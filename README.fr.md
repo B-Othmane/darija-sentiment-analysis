@@ -34,7 +34,7 @@ python darija_sentiment.py --data /path/to/your-comments.csv --comment "tp 3awnn
 2. Répartir les données en jeux d’entraînement (80 %) et de test (20 %) en conservant les proportions des classes. Ajuster la vectorisation TF-IDF uniquement sur les textes d’entraînement.
 3. Comparer une régression logistique avec unigrammes, une régression logistique avec unigrammes et bigrammes, puis un perceptron multicouche (MLP) avec les mêmes unigrammes et bigrammes.
 
-Le [notebook du projet](notebooks/darija_sentiment.ipynb) utilise 202 commentaires, répartis à parts égales entre les deux classes, avec 41 exemples réservés au test.
+Le [notebook du projet](notebooks/darija_sentiment.ipynb) utilise le [jeu de données d’origine](data/darijadata.csv) de 202 commentaires, répartis à parts égales entre les deux classes, avec 41 exemples réservés au test.
 
 | Modèle | Taux de bonnes classifications sur le jeu de test |
 | --- | ---: |
@@ -44,4 +44,4 @@ Le [notebook du projet](notebooks/darija_sentiment.ipynb) utilise 202 commentair
 
 La régression logistique avec unigrammes et bigrammes a été retenue pour la démonstration interactive du projet. Le même petit jeu de test a servi à comparer les variantes, ce qui rend ces résultats exploratoires. Le prétraitement est conçu pour la darija en caractères latins et les commentaires portent principalement sur la vie scolaire.
 
-Cette version inclut le notebook et un échantillon fictif. Pour relancer le notebook dans Jupyter, placez une copie autorisée de `darijadata.csv` à la racine du dépôt ou à côté du notebook. La démonstration en ligne de commande fonctionne avec l’échantillon fourni.
+Ouvrez le notebook dans Jupyter après avoir installé les dépendances du projet. Pour entraîner les modèles sur le même CSV en ligne de commande, exécutez `python darija_sentiment.py --data data/darijadata.csv`. Les paramètres d’entraînement diffèrent entre le notebook et le script. Le notebook enregistre ses modèles localement.

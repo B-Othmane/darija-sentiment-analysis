@@ -3,6 +3,7 @@
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
-darijadata.csv
+/darijadata.csv
+/notebooks/darijadata.csv
 *.pkl
 *.joblib

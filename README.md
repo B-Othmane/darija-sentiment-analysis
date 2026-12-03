@@ -34,7 +34,7 @@ python darija_sentiment.py --data /path/to/your-comments.csv --comment "tp 3awnn
 2. Make a stratified 80/20 train/test split. Fit TF-IDF on the training text only.
 3. Compare logistic regression with word unigrams, logistic regression with word unigrams and bigrams, and a multilayer perceptron (MLP) with the same unigram and bigram features.
 
-The [coursework notebook](notebooks/darija_sentiment.ipynb) used 202 comments, split evenly between the two labels, with 41 held-out examples.
+The [coursework notebook](notebooks/darija_sentiment.ipynb) uses the [original dataset](data/darijadata.csv) of 202 comments, split evenly between the two labels, with 41 held-out examples.
 
 | Model | Accuracy on the coursework split |
 | --- | ---: |
@@ -44,4 +44,4 @@ The [coursework notebook](notebooks/darija_sentiment.ipynb) used 202 comments, s
 
 The unigram-and-bigram logistic regression model was selected for the original interactive demo. Because the same small split was used to compare models, these numbers are exploratory. The preprocessing targets Latin-script Darija, and the dataset covers a narrow school-review domain.
 
-The original dataset and fitted model files are excluded from this public-ready copy. To run the coursework notebook, place your authorized `darijadata.csv` in the repository root or next to the notebook, and open it in Jupyter. The command-line demo is available with the bundled fictional examples alone.
+Open the coursework notebook in Jupyter after installing the project dependencies. Run `python darija_sentiment.py --data data/darijadata.csv` to train with the same CSV from the command line. The CLI and notebook use different training settings. The notebook writes its fitted model files locally.
